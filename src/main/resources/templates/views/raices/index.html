@@ -1,0 +1,43 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout/base :: layout(~{::title}, ~{::section})}">
+<head><title>Raíces de Ecuaciones</title></head>
+<body>
+<section class="container my-4">
+  <div class="card">
+    <div class="card-header elegant-header">
+      <h4 class="mb-0"><i class="bi bi-bullseye me-2"></i>Unidad II — Raíces de Ecuaciones</h4>
+    </div>
+    <div class="card-body">
+      <p class="text-muted">Cálculo de raíces para funciones usando métodos cerrados y abiertos.</p>
+      <hr>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-header elegant-header-primary text-white">
+              <i class="bi bi-lock-fill me-2"></i>Métodos Cerrados
+            </div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/raices/biseccion}" class="list-group-item list-group-item-action"><i class="bi bi-calculator me-2" style="color:var(--elegant-primary)"></i>Método de Bisección</a>
+              <a th:href="@{/raices/reglafalsa}" class="list-group-item list-group-item-action"><i class="bi bi-rulers me-2" style="color:var(--elegant-primary)"></i>Método de Regla Falsa</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-header elegant-header-soft">
+              <i class="bi bi-unlock me-2"></i>Métodos Abiertos
+            </div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/raices/puntofijo}" class="list-group-item list-group-item-action"><i class="bi bi-arrow-repeat me-2" style="color:var(--elegant-primary)"></i>Punto Fijo</a>
+              <a th:href="@{/raices/newtonraphson}" class="list-group-item list-group-item-action"><i class="bi bi-graph-up-arrow me-2" style="color:var(--elegant-primary)"></i>Newton-Raphson</a>
+              <a th:href="@{/raices/secante}" class="list-group-item list-group-item-action"><i class="bi bi-slash-lg me-2" style="color:var(--elegant-primary)"></i>Secante</a>
+              <a th:href="@{/raices/secante-modificada}" class="list-group-item list-group-item-action"><i class="bi bi-bezier me-2" style="color:var(--elegant-primary)"></i>Secante Modificada</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

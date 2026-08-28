@@ -1,0 +1,155 @@
+/* YABE - estilo minimalista novato - paleta elegante */
+:root{
+  --elegant-bg:#F9F7F4;
+  --elegant-surface:#FFFFFF;
+  --elegant-border:#E8E0D3;
+  --elegant-text:#2E3A44;
+  --elegant-muted:#7A8893;
+  --elegant-primary:#5A6D5A; /* sage elegante */
+  --elegant-primary-hover:#4A5B4A;
+  --elegant-dark:#2F3E46;
+  --elegant-accent:#C2A878; /* beige dorado elegante */
+}
+
+body{
+  background:var(--elegant-bg);
+  color:var(--elegant-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Cards simples estilo novato */
+.card{
+  background:var(--elegant-surface);
+  border:1px solid var(--elegant-border) !important;
+  border-radius:12px !important;
+  box-shadow: 0 1px 3px rgba(46,58,68,0.06) !important;
+}
+.card-header{
+  border-bottom:1px solid var(--elegant-border) !important;
+  font-weight:600;
+  padding:0.9rem 1.2rem !important;
+}
+/* Headers elegantes planos, sin gradientes */
+.elegant-header{
+  background: var(--elegant-dark) !important;
+  color:#fff !important;
+}
+.elegant-header-primary{
+  background: var(--elegant-primary) !important;
+  color:#fff !important;
+}
+.elegant-header-soft{
+  background:#EFE9DE !important;
+  color:var(--elegant-dark) !important;
+  border-bottom:2px solid var(--elegant-accent) !important;
+}
+
+/* Navbar novato simple */
+.elegant-navbar{
+  background: var(--elegant-dark) !important;
+  border-bottom:3px solid var(--elegant-accent);
+}
+.elegant-navbar .navbar-brand{
+  font-weight:700;
+  color:#fff !important;
+  letter-spacing:0.02em;
+}
+.elegant-navbar .nav-link{
+  color:#D9DDDC !important;
+  font-size:0.92rem;
+  padding:0.5rem 0.8rem !important;
+}
+.elegant-navbar .nav-link:hover{
+  color:#fff !important;
+  background:rgba(255,255,255,0.08);
+  border-radius:6px;
+}
+
+/* Botones simples */
+.btn{
+  border-radius:8px !important;
+  font-weight:500;
+  padding:0.5rem 1.1rem;
+  font-size:0.9rem;
+}
+.btn-primary{
+  background:var(--elegant-primary) !important;
+  border-color:var(--elegant-primary) !important;
+}
+.btn-primary:hover{
+  background:var(--elegant-primary-hover) !important;
+  border-color:var(--elegant-primary-hover) !important;
+}
+.btn-outline-primary{
+  color:var(--elegant-primary) !important;
+  border-color:var(--elegant-primary) !important;
+}
+.btn-outline-primary:hover{
+  background:var(--elegant-primary) !important;
+  color:#fff !important;
+}
+
+/* Formularios novato */
+.form-control, .form-select{
+  border:1px solid var(--elegant-border) !important;
+  border-radius:8px !important;
+  padding:0.55rem 0.85rem;
+  font-size:0.93rem;
+  background:#fff;
+}
+.form-control:focus, .form-select:focus{
+  border-color:var(--elegant-accent) !important;
+  box-shadow:0 0 0 3px rgba(194,168,120,0.18) !important;
+}
+.form-label{
+  font-weight:600;
+  font-size:0.88rem;
+  color:var(--elegant-text);
+  margin-bottom:0.3rem;
+}
+.form-text{
+  color:var(--elegant-muted);
+  font-size:0.82rem;
+}
+
+/* Tablas simples */
+.table thead th{
+  background:var(--elegant-dark) !important;
+  color:#fff !important;
+  font-weight:600;
+  font-size:0.82rem;
+  text-transform:uppercase;
+  letter-spacing:0.04em;
+  border:none !important;
+  padding:0.7rem 0.6rem !important;
+}
+.table tbody td{
+  font-size:0.88rem;
+  border-color:var(--elegant-border) !important;
+  padding:0.6rem !important;
+}
+
+/* Footer simple */
+.elegant-footer{
+  background:var(--elegant-surface);
+  border-top:1px solid var(--elegant-border);
+  color:var(--elegant-muted);
+}
+
+/* Alertas suaves */
+.alert{
+  border-radius:8px !important;
+  border:1px solid var(--elegant-border) !important;
+}
+
+/* List group simple */
+.list-group-item{
+  border-color:var(--elegant-border) !important;
+}
+.list-group-item-action:hover{
+  background:#F9F7F4 !important;
+}
+
+hr{ border-color:var(--elegant-border); opacity:1}
+.lead{ color:var(--elegant-muted); font-size:1rem}
+code{ background:#EFE9DE; color:var(--elegant-dark); padding:0.15rem 0.35rem; border-radius:4px; font-size:0.88em}

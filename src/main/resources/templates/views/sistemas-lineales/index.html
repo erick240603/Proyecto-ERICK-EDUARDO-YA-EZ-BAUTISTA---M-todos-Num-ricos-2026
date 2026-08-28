@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout/base :: layout(~{::title}, ~{::section})}">
+<head><title>Sistemas Lineales</title></head>
+<body>
+<section class="container my-4">
+  <div class="card">
+    <div class="card-header elegant-header">
+      <h4 class="mb-0"><i class="bi bi-grid-3x3-gap me-2"></i>Unidad III — Sistemas Lineales</h4>
+    </div>
+    <div class="card-body">
+      <p class="text-muted">Métodos directos e iterativos para sistemas de ecuaciones lineales.</p>
+      <hr>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-header elegant-header-primary text-center">Métodos Directos</div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/sistemas-lineales/determinantes}" class="list-group-item list-group-item-action">Determinantes</a>
+              <a th:href="@{/sistemas-lineales/eliminacion-gaussiana}" class="list-group-item list-group-item-action">Eliminación Gaussiana</a>
+              <a th:href="@{/sistemas-lineales/gauss-jordan}" class="list-group-item list-group-item-action">Gauss-Jordan</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-header elegant-header-soft text-center">Métodos Iterativos</div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/sistemas-lineales/jacobi}" class="list-group-item list-group-item-action">Jacobi</a>
+              <a th:href="@{/sistemas-lineales/gauss-seidel}" class="list-group-item list-group-item-action">Gauss-Seidel</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-header text-center" style="background:#EFE9DE; color:var(--elegant-dark)">No Lineales (2 ecuaciones)</div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/sistemas-no-lineales/punto-fijo}" class="list-group-item list-group-item-action">Punto Fijo</a>
+              <a th:href="@{/sistemas-no-lineales/newton-raphson}" class="list-group-item list-group-item-action">Newton-Raphson</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout/base :: layout(~{::title}, ~{::section})}">
+<head><title>Inicio</title></head>
+<body>
+<section class="container my-4">
+  <div class="card">
+    <div class="card-header elegant-header">
+      <h4 class="mb-0"><i class="bi bi-house me-2"></i>Métodos Numéricos <span style="font-weight:400; font-size:0.85rem; color:var(--elegant-accent); margin-left:8px;">— YABE</span></h4>
+    </div>
+    <div class="card-body">
+      <p class="text-muted">Sistema sencillo para resolver ejercicios de métodos numéricos. Elige una unidad:</p>
+      <hr>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h6 class="fw-bold"><i class="bi bi-bullseye me-2" style="color:var(--elegant-primary)"></i>Raíces de Ecuaciones</h6>
+              <p class="small text-muted mb-2">Bisección, Regla Falsa, Punto Fijo, Newton, Secante.</p>
+              <a th:href="@{/raices}" class="btn btn-sm btn-outline-primary">Entrar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h6 class="fw-bold"><i class="bi bi-grid-3x3-gap me-2" style="color:var(--elegant-primary)"></i>Sistemas Lineales</h6>
+              <p class="small text-muted mb-2">Gauss, Gauss-Jordan, Jacobi, Gauss-Seidel.</p>
+              <a th:href="@{/sistemas-lineales}" class="btn btn-sm btn-outline-primary">Entrar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h6 class="fw-bold"><i class="bi bi-graph-up me-2" style="color:var(--elegant-primary)"></i>Ajuste de Curvas</h6>
+              <p class="small text-muted mb-2">Regresión lineal, polinomial e interpolación.</p>
+              <a th:href="@{/ajuste-curvas}" class="btn btn-sm btn-outline-primary">Entrar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h6 class="fw-bold"><i class="bi bi-activity me-2" style="color:var(--elegant-primary)"></i>Derivación</h6>
+              <p class="small text-muted mb-2">Diferencias finitas hasta 4º orden.</p>
+              <a th:href="@{/derivacion}" class="btn btn-sm btn-outline-primary">Entrar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h6 class="fw-bold"><i class="bi bi-layers me-2" style="color:var(--elegant-primary)"></i>Integración</h6>
+              <p class="small text-muted mb-2">Trapecio, Simpson 1/3, 3/8.</p>
+              <a th:href="@{/integracion}" class="btn btn-sm btn-outline-primary">Entrar</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100" style="background:#EFE9DE; border-color:var(--elegant-accent) !important;">
+            <div class="card-body">
+              <h6 class="fw-bold" style="color:var(--elegant-dark)"><i class="bi bi-info-circle me-2"></i>¿Cómo usar?</h6>
+              <p class="small mb-0" style="color:var(--elegant-muted)">Selecciona el método, llena los datos y presiona <strong>Resolver</strong>. Todo es directo, sin pasos extra.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

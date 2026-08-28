@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout/base :: layout(~{::title}, ~{::section})}">
+<head><title>Ajuste de Curvas</title></head>
+<body>
+<section class="container my-4">
+  <div class="card">
+    <div class="card-header elegant-header">
+      <h4 class="mb-0"><i class="bi bi-graph-up-arrow me-2"></i>Unidad IV — Ajuste de Curvas</h4>
+    </div>
+    <div class="card-body">
+      <p class="text-muted">Regresión e interpolación para datos experimentales.</p>
+      <hr>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-header elegant-header-primary text-center">Regresión — Mínimos Cuadrados</div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/ajuste-curvas/regresion-lineal}" class="list-group-item list-group-item-action">Regresión Lineal</a>
+              <a th:href="@{/ajuste-curvas/regresion-polinomial}" class="list-group-item list-group-item-action">Regresión Polinomial</a>
+              <a th:href="@{/ajuste-curvas/regresion-multiple}" class="list-group-item list-group-item-action">Regresión Múltiple</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-header elegant-header-soft text-center">Interpolación</div>
+            <div class="list-group list-group-flush">
+              <a th:href="@{/ajuste-curvas/diferencias-divididas}" class="list-group-item list-group-item-action">Diferencias Divididas (Newton)</a>
+              <a th:href="@{/ajuste-curvas/lagrange}" class="list-group-item list-group-item-action">Lagrange (grado ≤ 4)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
